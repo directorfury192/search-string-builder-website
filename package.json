@@ -1,0 +1,7 @@
+{
+  "name": "search-string-builder-preview",
+  "private": true,
+  "scripts": {
+    "dev": "node deploy/dev.mjs"
+  }
+}
